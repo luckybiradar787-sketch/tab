@@ -1,0 +1,14 @@
+<h2 class="text-center bg-info mt-4">NgForTab</h2>
+<ul class="nav nav-pills ">
+    <li *ngFor="let tab of tabArr" class="nav-item" >
+        <a href="javascript:;" [ngClass]="{active:selectedFrame.toLocaleLowerCase().includes(tab.frameworkName)}" 
+         class="nav-link" 
+         (click)="onTabChange(tab.frameworkName)">
+        {{tab.tabTitle}}</a></li>
+</ul>
+<hr>
+<div class="card">
+   <ng-container *ngFor="let tab of tabArr">
+     <div class="card-body" [innerHTML]="tab.tabContent" *ngIf="selectedFrame.toLowerCase().includes(tab.frameworkName)"> </div>
+   </ng-container>
+</div>

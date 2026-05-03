@@ -1,0 +1,32 @@
+
+<h2 class="text-center bg-info mt-4">NgIf Tab</h2>
+<ul class="nav nav-pills ">
+    <li class="nav-item"><a href="javascript:;"[ngClass]="{active:selectedskill.toLowerCase().includes('angular')}" 
+        class="nav-link"
+        (click)="onTabChange('angular')"  >Angular</a></li>
+    <li class="nav-item"><a href="javascript:;"[ngClass]="{active:selectedskill.toLowerCase().includes('javascript')}" 
+        class="nav-link"
+        (click)="onTabChange('javascript')">JavaScript</a></li>
+    <li class="nav-item"><a href="javascript:;"[ngClass]="{active:selectedskill.toLowerCase().includes('node')}" 
+        class="nav-link"
+        (click)="onTabChange('node')">Node </a></li>
+    <li class="nav-item"><a href="javascript:;"[ngClass]="{active:selectedskill.toLowerCase().includes('expresso')}" 
+        class="nav-link"
+        (click)="onTabChange('expresso')">Expresso</a></li>
+</ul>
+<hr>
+
+<div class="tab-content">
+    <div class="card" *ngIf="selectedskill.toLowerCase().includes('angular')">
+        <div class="card-body"><strong>Angular</strong>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Modi temporibus dignissimos sed exercitationem quo accusantium totam repudiandae iste facilis error, voluptates culpa nulla id aspernatur reprehenderit tempora iusto earum pariatur!</div>
+    </div>
+    <div class="card" *ngIf="selectedskill.toLowerCase().includes('javascript')">
+        <div class="card-body"><strong>JavaScript</strong>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dolorem fugiat officia modi ullam, minima nobis magni eaque, cum ipsam sit harum enim debitis, dolor suscipit exercitationem dignissimos totam. Quisquam, in.</div>
+    </div>
+    <div class="card" *ngIf="selectedskill.toLowerCase().includes('node')">
+        <div class="card-body"><strong>Node</strong>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusantium quaerat, numquam amet sequi voluptas odio explicabo iusto nisi quod doloremque a nostrum debitis dolores, iure, voluptatem similique ab ad. Impedit?</div>
+    </div>
+    <div class="card" *ngIf="selectedskill.toLowerCase().includes('expresso')">
+        <div class="card-body"><strong>Expresso</strong>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab doloribus modi odit reiciendis quas architecto eligendi, sint sit cum itaque saepe vitae sunt eius blanditiis quo. Deleniti esse reiciendis voluptatum.</div>
+    </div>
+</div>

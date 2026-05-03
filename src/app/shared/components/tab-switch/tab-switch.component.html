@@ -1,0 +1,21 @@
+<h2 class="text-center bg-info mt-4">NgSwitch</h2>
+
+<ul class="nav nav-pills ">
+    <li class="nav-item"><a href="javascript:;"[ngClass]="{active:selectItem.toLowerCase().includes('html')}" class="nav-link"
+        (click)="onTabChange('html')">HTML</a></li>
+    <li class="nav-item"><a href="javascript:;"[ngClass]="{active:selectItem.toLowerCase().includes('angular')}" class="nav-link"
+         (click)="onTabChange('angular')">ANGULAR</a></li>
+    <li class="nav-item"><a href="javascript:;"[ngClass]="{active:selectItem.toLowerCase().includes('javascript')}" class="nav-link"
+         (click)="onTabChange('javascript')">JAVASCRIPT</a></li>
+    <li class="nav-item"><a href="javascript:;"[ngClass]="{active:selectItem.toLowerCase().includes('node js')}" class="nav-link"
+         (click)="onTabChange('node js')">NODE JS</a></li>
+</ul>
+
+<hr>
+
+<ng-container [ngSwitch]="selectItem">
+    <p  *ngSwitchCase="'html'" class="alert alert-info"><strong>HTML</strong>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum autem obcaecati at amet omnis accusamus ex consequuntur inventore itaque quos necessitatibus iste, voluptatibus, quod ducimus impedit fuga distinctio harum molestias!</p>
+    <p  *ngSwitchCase="'angular'" class="alert alert-success"><strong>Angular</strong>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum autem obcaecati at amet omnis accusamus ex consequuntur inventore itaque quos necessitatibus iste, voluptatibus, quod ducimus impedit fuga distinctio harum molestias!</p>
+    <p  *ngSwitchCase="'javascript'" class="alert alert-danger"><strong>Javascript</strong>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum autem obcaecati at amet omnis accusamus ex consequuntur inventore itaque quos necessitatibus iste, voluptatibus, quod ducimus impedit fuga distinctio harum molestias!</p>
+    <p  *ngSwitchCase="'node js'" class="alert alert-primary"><strong>Node Js</strong>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum autem obcaecati at amet omnis accusamus ex consequuntur inventore itaque quos necessitatibus iste, voluptatibus, quod ducimus impedit fuga distinctio harum molestias!</p>
+</ng-container>

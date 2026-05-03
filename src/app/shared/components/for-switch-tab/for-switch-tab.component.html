@@ -1,0 +1,20 @@
+
+<h3 class="text-center bg-primary mt-4">Using NgFor in switchCaseTab</h3>
+
+<ul class="nav nav-pills ">
+  <li class="nav-item" *ngFor="let tab of lucky">
+    <a 
+      href="javascript:;" 
+      class="nav-link"
+      [ngClass]="{active: selectItem === tab.title}"
+      (click)="onTabChange(tab.title)">
+      {{ tab.title | uppercase }}
+    </a>
+  </li>
+</ul>
+<hr>
+<ng-container *ngFor="let tab of lucky">
+  <p *ngIf="selectItem === tab.title" class="alert " [ngClass]="tab.class">
+    <strong>{{ tab.title | uppercase }}</strong> {{ tab.content }}
+  </p>
+</ng-container>
